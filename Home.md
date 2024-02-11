@@ -1,14 +1,17 @@
 
 ![image](https://github.com/ishratafroz/University-Student-App/assets/103265005/f7ebcf03-0ea1-40da-9099-270b5d1b4529)
+
 Fig 1: Flow chart of the entire application.
+
 ![image](https://github.com/ishratafroz/University-Student-App/assets/103265005/ddc09a69-7d36-475b-a128-2e59b6c8c457)
+
 Fig 2: Schema diagram
+
 ![image](https://github.com/ishratafroz/University-Student-App/assets/103265005/3b2ec916-3fac-422c-8d69-b446a22b325a)
 ![image](https://github.com/ishratafroz/University-Student-App/assets/103265005/30bec471-a236-43e4-bf16-179ab1622319)
 ![image](https://github.com/ishratafroz/University-Student-App/assets/103265005/97365300-6c1c-42bf-a6d5-df601d1dfef7)
 ![image](https://github.com/ishratafroz/University-Student-App/assets/103265005/cb69a13f-aa63-499f-9fe8-43d3f148e7fa)
 ![image](https://github.com/ishratafroz/University-Student-App/assets/103265005/3592c5c0-3339-4a25-85d5-4a7c865eb850)
-![image](https://github.com/ishratafroz/University-Student-App/assets/103265005/19253407-5b48-4406-84ff-78e3be51177a)
 ![image](https://github.com/ishratafroz/University-Student-App/assets/103265005/dbe83847-7230-453b-b78c-41d2bfdec7ac)
 ![image](https://github.com/ishratafroz/University-Student-App/assets/103265005/b30ff9e3-cae9-4dd0-b826-a91a55b7b817)
 ![image](https://github.com/ishratafroz/University-Student-App/assets/103265005/d84fe81c-a657-4f17-99bd-0ed254f98f8b)
